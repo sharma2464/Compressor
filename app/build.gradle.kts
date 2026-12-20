@@ -18,8 +18,8 @@ android {
         applicationId = "app.petit.files"
         minSdk = 24
         targetSdk = 37
-        versionCode = 27
-        versionName = "1.6.4"
+        versionCode = 28
+        versionName = "1.7.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
